@@ -1,0 +1,6 @@
+test_lru 5 0.00190826
+test_lfu 5 0.0020167
+test_priority 5 0.00177382
+test_avl 5 0.00215712
+test_simulator 4 0.0192006
+---

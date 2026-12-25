@@ -1,0 +1,11 @@
+C:/Users/yasha/Downloads/ADS Project Term 2/multi-level cache simulator/build-ninja/CMakeFiles/cache_core.dir
+C:/Users/yasha/Downloads/ADS Project Term 2/multi-level cache simulator/build-ninja/CMakeFiles/cache_server.dir
+C:/Users/yasha/Downloads/ADS Project Term 2/multi-level cache simulator/build-ninja/CMakeFiles/test_lru.dir
+C:/Users/yasha/Downloads/ADS Project Term 2/multi-level cache simulator/build-ninja/CMakeFiles/test_lfu.dir
+C:/Users/yasha/Downloads/ADS Project Term 2/multi-level cache simulator/build-ninja/CMakeFiles/test_priority.dir
+C:/Users/yasha/Downloads/ADS Project Term 2/multi-level cache simulator/build-ninja/CMakeFiles/test_avl.dir
+C:/Users/yasha/Downloads/ADS Project Term 2/multi-level cache simulator/build-ninja/CMakeFiles/test_simulator.dir
+C:/Users/yasha/Downloads/ADS Project Term 2/multi-level cache simulator/build-ninja/CMakeFiles/cache_benchmark.dir
+C:/Users/yasha/Downloads/ADS Project Term 2/multi-level cache simulator/build-ninja/CMakeFiles/test.dir
+C:/Users/yasha/Downloads/ADS Project Term 2/multi-level cache simulator/build-ninja/CMakeFiles/edit_cache.dir
+C:/Users/yasha/Downloads/ADS Project Term 2/multi-level cache simulator/build-ninja/CMakeFiles/rebuild_cache.dir

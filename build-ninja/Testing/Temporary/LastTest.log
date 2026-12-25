@@ -1,0 +1,83 @@
+Start testing: Dec 26 01:19 India Standard Time
+----------------------------------------------------------
+1/5 Testing: test_lru
+1/5 Test: test_lru
+Command: "C:/Users/yasha/Downloads/ADS Project Term 2/multi-level cache simulator/build-ninja/test_lru.exe"
+Directory: C:/Users/yasha/Downloads/ADS Project Term 2/multi-level cache simulator/build-ninja
+"test_lru" start time: Dec 26 01:19 India Standard Time
+Output:
+----------------------------------------------------------
+test_lru passed
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"test_lru" end time: Dec 26 01:19 India Standard Time
+"test_lru" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/5 Testing: test_lfu
+2/5 Test: test_lfu
+Command: "C:/Users/yasha/Downloads/ADS Project Term 2/multi-level cache simulator/build-ninja/test_lfu.exe"
+Directory: C:/Users/yasha/Downloads/ADS Project Term 2/multi-level cache simulator/build-ninja
+"test_lfu" start time: Dec 26 01:19 India Standard Time
+Output:
+----------------------------------------------------------
+test_lfu passed
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"test_lfu" end time: Dec 26 01:19 India Standard Time
+"test_lfu" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/5 Testing: test_priority
+3/5 Test: test_priority
+Command: "C:/Users/yasha/Downloads/ADS Project Term 2/multi-level cache simulator/build-ninja/test_priority.exe"
+Directory: C:/Users/yasha/Downloads/ADS Project Term 2/multi-level cache simulator/build-ninja
+"test_priority" start time: Dec 26 01:19 India Standard Time
+Output:
+----------------------------------------------------------
+test_priority passed
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"test_priority" end time: Dec 26 01:19 India Standard Time
+"test_priority" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/5 Testing: test_avl
+4/5 Test: test_avl
+Command: "C:/Users/yasha/Downloads/ADS Project Term 2/multi-level cache simulator/build-ninja/test_avl.exe"
+Directory: C:/Users/yasha/Downloads/ADS Project Term 2/multi-level cache simulator/build-ninja
+"test_avl" start time: Dec 26 01:19 India Standard Time
+Output:
+----------------------------------------------------------
+test_avl passed
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"test_avl" end time: Dec 26 01:19 India Standard Time
+"test_avl" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/5 Testing: test_simulator
+5/5 Test: test_simulator
+Command: "C:/Users/yasha/Downloads/ADS Project Term 2/multi-level cache simulator/build-ninja/test_simulator.exe"
+Directory: C:/Users/yasha/Downloads/ADS Project Term 2/multi-level cache simulator/build-ninja
+"test_simulator" start time: Dec 26 01:19 India Standard Time
+Output:
+----------------------------------------------------------
+test_simulator passed
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"test_simulator" end time: Dec 26 01:19 India Standard Time
+"test_simulator" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 26 01:19 India Standard Time
